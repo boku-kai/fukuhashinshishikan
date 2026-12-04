@@ -1,0 +1,79 @@
+{
+ "id": "w221",
+ "repo": "fukuhashinshishikan",
+ "repository": "https://github.com/boku-kai/fukuhashinshishikan",
+ "title": "伏波神祠詩巻",
+ "writer": "黄庭堅",
+ "script": "行書",
+ "era": "北宋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Huang_Tingjian_Fu_Bo_Shen_Ci.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Huang_Tingjian_Fu_Bo_Shen_Ci.jpg",
+   "width": 650,
+   "height": 259,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "",
+   "description": "​[宋] 黄庭坚 《伏波神祠诗卷》（局部）纸本墨迹 来自http://www.seattlecentral.org/faculty/cmalody/T3ma/chinacallig.htm",
+   "date": ""
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Huang_Tingjian_Fu_Bo_Shen_Ci3..JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Huang_Tingjian_Fu_Bo_Shen_Ci3..JPG",
+   "width": 2056,
+   "height": 1000,
+   "license": "Public domain",
+   "artist": "Huang Tingjian",
+   "credit": "Replica 1960s tokyo, Japan",
+   "description": "Fu_Bo_Shen_Ci, calligraphy, 33.6cm height, ink on paper, hand scroll, opening part, ACE1101, in EISEI-BUNKO, Tokyo",
+   "date": "2011-09-22 10:28:30"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w221",
+   "title": "伏波神祠詩巻 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Huang_Tingjian_Fu_Bo_Shen_Ci3..JPG",
+   "credit": "Wikimedia Commons 「Huang Tingjian Fu Bo Shen Ci3..JPG」 Huang Tingjian / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w221/images/001.jpg",
+     "thumb": "books/cm-w221/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2056,
+     "height": 1000,
+     "rect": [
+      925,
+      115,
+      715,
+      760
+     ]
+    },
+    {
+     "file": "books/cm-w221/images/001.jpg",
+     "thumb": "books/cm-w221/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2056,
+     "height": 1000,
+     "rect": [
+      0,
+      20,
+      870,
+      960
+     ]
+    }
+   ]
+  }
+ ]
+}
